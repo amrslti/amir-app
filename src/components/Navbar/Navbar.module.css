@@ -1,0 +1,33 @@
+
+
+
+.HeaderWrapper{
+    box-shadow: 0 5px rgba(0, 0, 0, 0.2);
+
+}
+
+
+.Header{
+    
+    height: 50px;
+    display: flex;
+    justify-content: end;
+    align-items: center;
+    flex-direction: row-reverse;
+    
+}   
+    
+.Header ul{
+    
+    display: flex;
+    flex-direction: row-reverse;
+    padding-right: 40px;
+    
+
+}
+.Header ul li{
+    margin-left: 20px;
+    cursor: pointer;
+    color: black;
+      
+}

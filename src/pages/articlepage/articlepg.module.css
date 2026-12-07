@@ -1,0 +1,18 @@
+.Articlepg{
+    text-align: center;
+}
+.Articlepg h1{
+    padding-top: 20px;
+    text-align: end;
+
+}
+.Articlepg img{
+    padding-top: 20px;
+    width: 50%;
+    height: 500px;
+    object-fit: contain;
+}
+.Articlepg p{
+    padding-top: 15px;
+    padding-bottom:15px ;
+}

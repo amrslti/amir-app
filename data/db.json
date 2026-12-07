@@ -1,0 +1,61 @@
+{
+  "articles": [
+      {
+        "id": 1,
+        "imageUrl": "",
+        "title": "Doge demon",
+        "motorV": "6.8",
+        "karkard": "12000km"
+      },
+      {
+        "id": 2,
+        "imageUrl": "",
+        "title": "Doge hellcat",
+        "motorV": "6.4",
+        "karkard": "65000km"
+      },
+      {
+        "id": 3,
+        "imageUrl": "",
+        "title": "Doge redeye",
+        "motorV": "4.6",
+        "karkard": "13000"
+      },
+      {
+        "id": 4,
+        "imageUrl": "",
+        "title": "Doge demonhellcat",
+        "motorV": "5.6",
+        "karkard": "26000"
+      },
+      {
+        "id": 5,
+        "imageUrl": "",
+        "title": "Doge demon",
+        "motorV": "6.8",
+        "karkard": "12000km"
+      },
+      {
+        "id": 6,
+        "imageUrl": "",
+        "title": "Doge hellcat",
+        "motorV": "6.4",
+        "karkard": "65000km"
+      },
+      {
+        "id": 7,
+        "imageUrl": "",
+        "title": "Doge redeye",
+        "motorV": "4.6",
+        "karkard": "13000"
+      },
+      {
+        "id": 8,
+        "imageUrl": "",
+        "title": "Doge demonhellcat",
+        "motorV": "5.6",
+        "karkard": "26000"
+      }
+    
+    ]
+}

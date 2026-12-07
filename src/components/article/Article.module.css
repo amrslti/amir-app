@@ -1,0 +1,19 @@
+.articleWrapper{
+    height:330px ;
+    box-shadow: 3px 3px 3px #ccc; 
+    margin-bottom: 20px;
+    text-align: end;
+    font-size: 12px;
+    cursor: pointer;
+    
+}
+.articleWrapper img{
+    height: 250px;
+    width: 100%;
+    object-fit: cover;
+    
+}
+.articleWrapper ul li{
+    padding-top: 5px;
+    padding-right: 5px;
+}
