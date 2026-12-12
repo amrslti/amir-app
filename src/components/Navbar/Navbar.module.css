@@ -1,8 +1,15 @@
-
-
+.HeadHead{
+    
+    display: flex;
+    flex-direction: row-reverse;
+    align-items: center;
+    justify-content: space-between;
+}
 
 .HeaderWrapper{
     box-shadow: 0 5px rgba(0, 0, 0, 0.2);
+    
+    
 
 }
 
@@ -22,6 +29,7 @@
     display: flex;
     flex-direction: row-reverse;
     padding-right: 40px;
+    justify-content: center ;
     
 
 }
@@ -29,5 +37,22 @@
     margin-left: 20px;
     cursor: pointer;
     color: black;
+    display: inline-block;
+    justify-content: right;
+    
+   
       
+}
+.Linkk{
+
+    background-color: cornflowerblue;
+    padding: 5px;
+    border-radius: 7px;
+    box-shadow: 2px 2px 2px rgba(0, 0, 0, 0.2);
+    color: white;
+    align-items: center;
+    
+    
+   
+ 
 }
