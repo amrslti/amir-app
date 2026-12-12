@@ -20,11 +20,11 @@ function Header() {
             <Link to="/">amirali </Link>
           </h1>
           <ul>
-            <li>
-              <Link to="/">ماشین ها</Link>
+            <li> 
+              <Link to="/">لیست مقالات </Link>
             </li>
             <li>
-              <Link> ماشین </Link>
+              <Link>مقاله جدید </Link>
             </li>
             <li>
               <Link to="/about">درباره </Link>
